@@ -1,6 +1,6 @@
 {
   "name": "osheet-cpp",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Video contact sheet generator: FFmpeg decode + Skia render",
   "dependencies": [
     {
@@ -37,5 +37,5 @@
       "name": "argparse"
     }
   ],
-  "builtin-baseline": "4702e381dbbd9b54d3f7e1eb565cd8981c1814cd"
+  "builtin-baseline": "bfef7b7805d1437faf4c3acca14a4f096d573f67"
 }
